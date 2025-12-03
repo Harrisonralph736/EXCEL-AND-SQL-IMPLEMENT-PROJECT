@@ -1,0 +1,309 @@
+City,Industry,Average_Salary
+Abu Dhabi,Banking,232517.5
+Amsterdam,Banking,164402.5714
+Austin,Banking,105972
+Belfast,Banking,80812.3333
+Berlin,Banking,82189.1667
+Boston,Banking,780303.5
+Brisbane,Banking,337946
+Buffalo,Banking,582032
+Cardiff,Banking,85892
+Chennai,Banking,40672
+Dallas,Banking,17804
+Dubai,Banking,115383
+Edinburgh,Banking,44317
+Frankfurt,Banking,72535
+London,Banking,67686
+Montreal,Banking,128991
+Munich,Banking,163714
+Mysore,Banking,25433
+New Delhi,Banking,82800
+Nice,Banking,85865.75
+Ottawa,Banking,1546309
+Paris,Banking,846930
+Rotterdam,Banking,172189.1429
+San Francisco,Banking,135391
+Seattle,Banking,237470.5
+Singapore,Banking,236417.3333
+Sydney,Banking,446965
+Toronto,Banking,67930
+Vancouver,Banking,321844.2
+Abu Dhabi,Consulting,103451.5
+Amsterdam,Consulting,84700
+Belfast,Consulting,390873
+Berlin,Consulting,54073
+Boston,Consulting,665193.5
+Brisbane,Consulting,112835.5
+Cardiff,Consulting,83868.5
+Coimbatore,Consulting,33480
+Dubai,Consulting,61121
+Edinburgh,Consulting,66425
+Frankfurt,Consulting,71690.6667
+Hyderabad,Consulting,95033
+London,Consulting,119743
+Melbourne,Consulting,356987
+Montreal,Consulting,104128
+Mumbai,Consulting,80377
+Munich,Consulting,141303
+Nice,Consulting,249892.75
+Ottawa,Consulting,786004
+Paris,Consulting,249043.25
+Pune,Consulting,71087
+Rotterdam,Consulting,292096.5714
+San Francisco,Consulting,308441.5
+Seattle,Consulting,79171.5
+Singapore,Consulting,79051.2
+Sydney,Consulting,59850.3333
+Vancouver,Consulting,453535.6667
+Abu Dhabi,Education,365687.75
+Amsterdam,Education,299744.5714
+Austin,Education,99478
+Belfast,Education,66555.25
+Bengaluru,Education,80669
+Berlin,Education,660617
+Boston,Education,88329.75
+Brisbane,Education,629496.3333
+Buffalo,Education,525870
+Cardiff,Education,97274
+Coimbatore,Education,5000
+Dallas,Education,91586.3333
+Dubai,Education,168293.125
+Edinburgh,Education,84681
+Frankfurt,Education,27434.25
+Hyderabad,Education,94250
+London,Education,467401
+Los Angeles,Education,138683.5
+Madurai,Education,100188
+Melbourne,Education,279998
+Montreal,Education,203305
+Mumbai,Education,91974
+Munich,Education,619754.5
+Mysore,Education,551421.5
+New Delhi,Education,1598579.5
+New York City,Education,48446
+Nice,Education,274459.75
+Paris,Education,76717.3333
+Pune,Education,61667
+Rotterdam,Education,100003
+San Francisco,Education,53484
+Seattle,Education,29151.3333
+Singapore,Education,207874.1429
+Sydney,Education,64137
+Toronto,Education,86578.75
+Vancouver,Education,55181
+Abu Dhabi,Finance,314305.5
+Amsterdam,Finance,90577.6667
+Austin,Finance,88511
+Belfast,Finance,71521.6667
+Bengaluru,Finance,78214
+Berlin,Finance,95318
+Boston,Finance,417776.5
+Brisbane,Finance,85512.75
+Buffalo,Finance,66319
+Cardiff,Finance,111449
+Dubai,Finance,73664
+Frankfurt,Finance,485005.5
+Hyderabad,Finance,403774.6667
+London,Finance,120358
+Madurai,Finance,1164210
+Manchester,Finance,220072
+Melbourne,Finance,103796
+Montreal,Finance,99430.5
+Mumbai,Finance,77766
+Munich,Finance,77975
+Mysore,Finance,66798
+New Delhi,Finance,38549.5
+New York City,Finance,127282
+Nice,Finance,375082.4286
+Ottawa,Finance,64212
+Paris,Finance,252246.2
+Pune,Finance,43185
+Rotterdam,Finance,371596
+San Francisco,Finance,930770
+Seattle,Finance,64570.6
+Singapore,Finance,60110
+Sydney,Finance,310338.6667
+Toronto,Finance,92862
+Vancouver,Finance,103770
+Abu Dhabi,Government,167761.5
+Amsterdam,Government,506012.6667
+Belfast,Government,81385.3333
+Berlin,Government,141903
+Brisbane,Government,109783.8571
+Cardiff,Government,64841.6667
+Dallas,Government,76495
+Dubai,Government,107608
+Edinburgh,Government,278090
+Frankfurt,Government,90453
+Hyderabad,Government,427523
+Los Angeles,Government,520109
+Manchester,Government,32971
+Melbourne,Government,175751.75
+Munich,Government,88794.3333
+New Delhi,Government,88883
+New York City,Government,111173.5
+Nice,Government,367380
+Ottawa,Government,55745.5
+Paris,Government,94606
+Pune,Government,86265
+Rotterdam,Government,400360
+Singapore,Government,159441.2857
+Sydney,Government,441098
+Toronto,Government,598730.6667
+Vancouver,Government,102151
+Abu Dhabi,Health Care,281406.4
+Amsterdam,Health Care,171845.5
+Belfast,Health Care,295666.2
+Bengaluru,Health Care,78406
+Berlin,Health Care,318958
+Boston,Health Care,70228.75
+Brisbane,Health Care,63370
+Buffalo,Health Care,2729055.333
+Cardiff,Health Care,92310.5
+Coimbatore,Health Care,136585
+Dallas,Health Care,111232.5
+Dubai,Health Care,436109.6667
+Edinburgh,Health Care,136157.6667
+Frankfurt,Health Care,71177.4
+Hyderabad,Health Care,61106.5
+London,Health Care,87297
+Los Angeles,Health Care,998685
+Melbourne,Health Care,334568.125
+Montreal,Health Care,269934.4
+Mumbai,Health Care,36897.5
+Munich,Health Care,77769.25
+New Delhi,Health Care,94464
+New York City,Health Care,46703.3333
+Nice,Health Care,369151.7
+Ottawa,Health Care,92542
+Paris,Health Care,320890.5
+Pune,Health Care,129598
+Rotterdam,Health Care,220862.3846
+Seattle,Health Care,354255
+Singapore,Health Care,69774
+Sydney,Health Care,93059.5
+Toronto,Health Care,98425.5
+Vancouver,Health Care,90045.5
+Abu Dhabi,Information Technology,129597.1429
+Amsterdam,Information Technology,298473.7143
+Austin,Information Technology,1466189
+Belfast,Information Technology,427829.125
+Bengaluru,Information Technology,120444
+Berlin,Information Technology,70332.5714
+Boston,Information Technology,268840.5714
+Brisbane,Information Technology,240599.5
+Buffalo,Information Technology,891394
+Cardiff,Information Technology,255127.6667
+Chennai,Information Technology,92446
+Coimbatore,Information Technology,264638.6667
+Dallas,Information Technology,84458
+Dubai,Information Technology,348907.4
+Edinburgh,Information Technology,69855
+Frankfurt,Information Technology,100599
+Hyderabad,Information Technology,74133.2
+Los Angeles,Information Technology,81134
+Madurai,Information Technology,55088.5
+Manchester,Information Technology,324322.5
+Melbourne,Information Technology,465500.375
+Montreal,Information Technology,84119.5
+Mumbai,Information Technology,79091
+Munich,Information Technology,99253.4
+Mysore,Information Technology,607349.5
+New Delhi,Information Technology,442447.25
+New York City,Information Technology,297186.5
+Nice,Information Technology,130331.6
+Ottawa,Information Technology,291590.8
+Paris,Information Technology,146681.4375
+Pune,Information Technology,58856
+Rotterdam,Information Technology,185101.2308
+San Francisco,Information Technology,197731
+San Jose,Information Technology,94326.5
+Seattle,Information Technology,44503.5
+Singapore,Information Technology,137422.6842
+Sydney,Information Technology,440682.5
+Toronto,Information Technology,380342.6667
+Vancouver,Information Technology,294365.75
+Abu Dhabi,Manufacturing,46478.25
+Belfast,Manufacturing,97254
+Bengaluru,Manufacturing,933464
+Berlin,Manufacturing,847078.6667
+Brisbane,Manufacturing,140833
+Cardiff,Manufacturing,92491
+Dubai,Manufacturing,248823.1667
+Edinburgh,Manufacturing,433704
+Frankfurt,Manufacturing,80281
+Hyderabad,Manufacturing,57226
+London,Manufacturing,42746
+Los Angeles,Manufacturing,162200
+Melbourne,Manufacturing,282403
+Montreal,Manufacturing,62022.5
+Mumbai,Manufacturing,427684.5
+Munich,Manufacturing,109815
+New York City,Manufacturing,73463
+Nice,Manufacturing,96658.5
+Paris,Manufacturing,135401
+Rotterdam,Manufacturing,58781.5
+San Francisco,Manufacturing,810754
+San Jose,Manufacturing,30865
+Seattle,Manufacturing,93314
+Singapore,Manufacturing,47489.8333
+Sydney,Manufacturing,38967
+Toronto,Manufacturing,65803.5
+Vancouver,Manufacturing,736796
+Abu Dhabi,Retail,422983.25
+Amsterdam,Retail,71569
+Bengaluru,Retail,56517
+Berlin,Retail,95561
+Boston,Retail,414393
+Brisbane,Retail,128969
+Buffalo,Retail,92810.3333
+Cardiff,Retail,569347.6667
+Coimbatore,Retail,88727
+Dubai,Retail,61826.25
+Edinburgh,Retail,100105
+Frankfurt,Retail,95691.5
+Hyderabad,Retail,67864
+Madurai,Retail,74229
+Manchester,Retail,43072
+Melbourne,Retail,238659.6667
+Montreal,Retail,68969
+Munich,Retail,75337.25
+Mysore,Retail,636769
+New Delhi,Retail,60874
+New York City,Retail,58869
+Nice,Retail,85548
+Paris,Retail,127022.6667
+Rotterdam,Retail,1221456
+San Jose,Retail,62018
+Singapore,Retail,75599.25
+Toronto,Retail,52024
+Vancouver,Retail,573846
+Abu Dhabi,Telecom,106249.5
+Amsterdam,Telecom,102177
+Bengaluru,Telecom,78380.5
+Berlin,Telecom,71824.5
+Boston,Telecom,82549.3333
+Brisbane,Telecom,131939
+Cardiff,Telecom,303577.5
+Dallas,Telecom,76103
+Dubai,Telecom,48714.5
+Edinburgh,Telecom,80998.5
+Frankfurt,Telecom,697520.5
+Hyderabad,Telecom,121483
+London,Telecom,60453
+Melbourne,Telecom,610172.5
+Montreal,Telecom,92703.6667
+Mumbai,Telecom,1363738
+New Delhi,Telecom,627124.3333
+Nice,Telecom,309414.3333
+Ottawa,Telecom,49760.25
+Paris,Telecom,424320.5
+Pune,Telecom,59430
+Rotterdam,Telecom,709377.5
+San Francisco,Telecom,134691
+San Jose,Telecom,110982
+Seattle,Telecom,462205
+Singapore,Telecom,293583.5556
+Toronto,Telecom,48942
+Vancouver,Telecom,64244.5
+Unknown,Unknown,0

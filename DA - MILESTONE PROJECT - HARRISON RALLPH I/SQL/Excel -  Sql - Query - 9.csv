@@ -1,0 +1,355 @@
+Job Title,Years of Professional Experience in Field,Total_Compensation
+Accountant,0,389945
+Accountant,1,381064
+Accountant,2,389030
+Accountant,3,324595
+Accountant,4,768487
+Accountant,5,272260
+Accountant,6,473194
+Accountant,7,49208
+Accountant,8,577854
+Accountant,9,429061
+Accountant,11,1027906
+Accountant,12,286382
+Accountant,15,71643
+Accountant,17,301608
+Accountant,18,348977
+Accountant,19,97877
+Accountant,20,111979
+Accountant,25,111460
+Business Analyst,0,602891
+Business Analyst,1,611854
+Business Analyst,2,635438
+Business Analyst,3,241202
+Business Analyst,4,270785
+Business Analyst,5,2628412
+Business Analyst,6,917660
+Business Analyst,8,192462
+Business Analyst,9,2864739
+Business Analyst,10,867703
+Business Analyst,11,120480
+Business Analyst,12,48113
+Business Analyst,14,119391
+Business Analyst,17,358216
+Business Analyst,18,289919
+Business Analyst,19,129569
+Business Analyst,20,156500
+Business Analyst,23,75428
+Business Analyst,24,120614
+Business Analyst,25,125713
+Data Analyst,0,569553
+Data Analyst,1,46362
+Data Analyst,2,138032
+Data Analyst,3,190385
+Data Analyst,4,507129
+Data Analyst,5,4363367
+Data Analyst,6,136378
+Data Analyst,7,1767883
+Data Analyst,9,966382
+Data Analyst,10,2304025
+Data Analyst,11,54347
+Data Analyst,12,809547
+Data Analyst,13,86052
+Data Analyst,15,388787
+Data Analyst,17,109353
+Data Analyst,18,108404
+Data Analyst,20,219954
+Data Analyst,25,1178377
+Data Scientist,0,1895347
+Data Scientist,1,129929
+Data Scientist,2,1147504
+Data Scientist,3,1090311
+Data Scientist,4,4340866
+Data Scientist,5,1560755
+Data Scientist,6,373794
+Data Scientist,7,1180692
+Data Scientist,8,357098
+Data Scientist,9,93368
+Data Scientist,10,135115
+Data Scientist,11,36236
+Data Scientist,12,64355
+Data Scientist,13,136976
+Data Scientist,15,201525
+Data Scientist,16,157640
+Data Scientist,17,971697
+Data Scientist,18,1097413
+Data Scientist,20,1092116
+Data Scientist,22,217143
+Data Scientist,25,76575
+Developer,0,681057
+Developer,1,444217
+Developer,2,214342
+Developer,3,2369319
+Developer,4,1808968
+Developer,5,1096911
+Developer,6,1214709
+Developer,7,534265
+Developer,8,1596891
+Developer,9,212851
+Developer,10,811707
+Developer,11,93635
+Developer,12,195575
+Developer,13,74816
+Developer,14,157315
+Developer,15,1366078
+Developer,18,2076550
+Developer,20,1286143
+Developer,25,1044231
+DevOps Engineer,0,2107794
+DevOps Engineer,3,65007
+DevOps Engineer,4,239202
+DevOps Engineer,5,1759777
+DevOps Engineer,6,206347
+DevOps Engineer,7,1103607
+DevOps Engineer,8,676646
+DevOps Engineer,9,1573349
+DevOps Engineer,10,1185337
+DevOps Engineer,12,127972
+DevOps Engineer,13,151374
+DevOps Engineer,14,792393
+DevOps Engineer,15,48513
+DevOps Engineer,16,104177
+DevOps Engineer,17,58482
+DevOps Engineer,18,122356
+DevOps Engineer,20,220919
+DevOps Engineer,22,70952
+DevOps Engineer,23,41569
+DevOps Engineer,24,87846
+DevOps Engineer,25,202433
+Doctor,0,1819795
+Doctor,1,1863485
+Doctor,2,671587
+Doctor,3,2166371
+Doctor,4,401924
+Doctor,5,747501
+Doctor,6,2095300
+Doctor,7,135784
+Doctor,8,187525
+Doctor,9,984299
+Doctor,10,1106856
+Doctor,12,2473948
+Doctor,14,110226
+Doctor,15,197042
+Doctor,16,152389
+Doctor,18,33373
+Doctor,19,12827
+Doctor,20,121961
+Doctor,25,273676
+HR Manager,0,3281312
+HR Manager,1,209772
+HR Manager,2,1733663
+HR Manager,3,186227
+HR Manager,4,2080650
+HR Manager,5,285801
+HR Manager,6,213998
+HR Manager,7,1515715
+HR Manager,8,50553
+HR Manager,9,179836
+HR Manager,11,65874
+HR Manager,12,198806
+HR Manager,15,79637
+HR Manager,20,237258
+HR Manager,23,738873
+HR Manager,25,44449
+Nurse,0,3832886
+Nurse,1,1288371
+Nurse,2,251677
+Nurse,3,1449587
+Nurse,4,1137516
+Nurse,5,1511828
+Nurse,6,83275
+Nurse,7,259507
+Nurse,8,109018
+Nurse,9,327171
+Nurse,10,591863
+Nurse,12,75632
+Nurse,13,115531
+Nurse,14,86412
+Nurse,15,435817
+Nurse,20,960739
+Nurse,23,126587
+Nurse,25,163899
+Product Manager,0,771297
+Product Manager,1,196715
+Product Manager,2,1553236
+Product Manager,3,529470
+Product Manager,4,642345
+Product Manager,5,1747720
+Product Manager,6,429787
+Product Manager,7,178573
+Product Manager,8,1052722
+Product Manager,9,876587
+Product Manager,10,312510
+Product Manager,11,59695
+Product Manager,12,273764
+Product Manager,15,85481
+Product Manager,16,87538
+Product Manager,17,1433016
+Product Manager,18,256517
+Product Manager,20,89429
+Product Manager,23,851927
+Product Manager,24,1848440
+Product Manager,25,1070679
+Professor,0,1309112
+Professor,1,1333761
+Professor,2,208458
+Professor,3,119943
+Professor,4,2772481
+Professor,5,538398
+Professor,6,156113
+Professor,7,1267821
+Professor,8,52910
+Professor,9,182678
+Professor,10,793885
+Professor,12,53344
+Professor,13,106289
+Professor,14,64064
+Professor,15,758924
+Professor,16,841088
+Professor,18,211623
+Professor,19,109351
+Professor,20,496793
+Professor,23,94977
+Professor,25,1268371
+Project Manager,0,313420
+Project Manager,1,1672651
+Project Manager,2,156153
+Project Manager,3,1211391
+Project Manager,4,1438548
+Project Manager,5,1292279
+Project Manager,6,234449
+Project Manager,7,223864
+Project Manager,8,120233
+Project Manager,9,221546
+Project Manager,10,1214940
+Project Manager,12,677952
+Project Manager,13,144017
+Project Manager,14,159843
+Project Manager,15,110886
+Project Manager,17,145476
+Project Manager,18,278520
+Project Manager,20,158395
+Project Manager,24,7204471
+Project Manager,25,665659
+QA Engineer,0,900262
+QA Engineer,1,1468126
+QA Engineer,2,206203
+QA Engineer,3,380466
+QA Engineer,4,265088
+QA Engineer,5,131288
+QA Engineer,6,62982
+QA Engineer,7,966518
+QA Engineer,8,534419
+QA Engineer,9,242908
+QA Engineer,10,66902
+QA Engineer,12,1856863
+QA Engineer,13,172907
+QA Engineer,15,1725887
+QA Engineer,17,2306646
+QA Engineer,18,696995
+QA Engineer,19,1390558
+QA Engineer,20,1158115
+QA Engineer,22,793130
+QA Engineer,23,66521
+QA Engineer,24,59881
+QA Engineer,25,595513
+Sales Executive,0,329131
+Sales Executive,1,299114
+Sales Executive,2,1167578
+Sales Executive,3,227330
+Sales Executive,4,222864
+Sales Executive,5,197921
+Sales Executive,6,224798
+Sales Executive,7,1421996
+Sales Executive,8,129607
+Sales Executive,9,1750038
+Sales Executive,10,97888
+Sales Executive,11,91204
+Sales Executive,12,84215
+Sales Executive,13,142609
+Sales Executive,14,75449
+Sales Executive,15,2368313
+Sales Executive,17,109874
+Sales Executive,19,114778
+Sales Executive,20,2312525
+Sales Executive,22,15432
+Sales Executive,25,48758
+Software Engineer,0,2616447
+Software Engineer,1,1970101
+Software Engineer,2,1064668
+Software Engineer,3,212760
+Software Engineer,4,415308
+Software Engineer,5,2105614
+Software Engineer,6,1453217
+Software Engineer,7,1394720
+Software Engineer,8,1975566
+Software Engineer,9,2659095
+Software Engineer,10,1038195
+Software Engineer,12,1534280
+Software Engineer,13,95205
+Software Engineer,14,1147047
+Software Engineer,15,442621
+Software Engineer,16,197449
+Software Engineer,17,34848
+Software Engineer,18,299429
+Software Engineer,19,112966
+Software Engineer,20,430359
+Software Engineer,22,173516
+Software Engineer,24,145336
+Software Engineer,25,2122615
+System Administrator,0,1925486
+System Administrator,1,65164
+System Administrator,2,298932
+System Administrator,3,1887930
+System Administrator,4,419050
+System Administrator,5,587055
+System Administrator,6,541660
+System Administrator,7,172429
+System Administrator,8,1179449
+System Administrator,9,2244769
+System Administrator,10,85849
+System Administrator,12,371362
+System Administrator,15,267322
+System Administrator,16,28978
+System Administrator,17,138780
+System Administrator,18,54596
+System Administrator,20,55798
+System Administrator,22,616677
+System Administrator,25,53026
+Teacher,0,1735092
+Teacher,1,131384
+Teacher,2,1042444
+Teacher,3,288883
+Teacher,4,744121
+Teacher,5,114946
+Teacher,6,397483
+Teacher,7,261044
+Teacher,8,1316019
+Teacher,9,703509
+Teacher,10,1039268
+Teacher,11,86504
+Teacher,13,79969
+Teacher,14,600662
+Teacher,15,2297095
+Teacher,16,107207
+Teacher,17,76586
+Teacher,18,168498
+Teacher,22,874835
+Teacher,23,97683
+Teacher,25,101185
+Unknown,0,40335
+Unknown,1,3198
+Unknown,2,14329
+Unknown,3,15612
+Unknown,4,52872
+Unknown,5,191317
+Unknown,6,3542
+Unknown,7,1818
+Unknown,10,1021
+Unknown,11,918
+Unknown,12,14340
+Unknown,13,0
+Unknown,15,9002
+Unknown,18,2571
+Unknown,19,0
+Unknown,23,5754

@@ -1,0 +1,235 @@
+Industry,Gender,Highest Level of Education Completed,Average_Salary
+Banking,Female,Bachelor's,466264
+Banking,Female,Diploma,155144
+Banking,Female,High School,109704.4
+Banking,Female,Master's,89663.5
+Banking,Female,Other,54585
+Banking,Female,PhD,68451
+Banking,Male,Bachelor's,1347452
+Banking,Male,Diploma,66295.6667
+Banking,Male,High School,68548
+Banking,Male,Master's,271605.3333
+Banking,Male,Other,349367.5
+Banking,Male,PhD,95540.3333
+Banking,Non-binary,Bachelor's,1215015
+Banking,Non-binary,Diploma,113080.6667
+Banking,Non-binary,High School,164402.25
+Banking,Non-binary,Master's,586915.6667
+Banking,Non-binary,Other,427524.1429
+Banking,Non-binary,PhD,232852.5
+Banking,Prefer not to say,Bachelor's,60061.25
+Banking,Prefer not to say,Diploma,139763.8
+Banking,Prefer not to say,Master's,105972
+Banking,Prefer not to say,Other,67686
+Banking,Prefer not to say,PhD,205793.4
+Consulting,Female,Diploma,477541
+Consulting,Female,High School,86793.6667
+Consulting,Female,Master's,91240
+Consulting,Female,Other,223587.2
+Consulting,Female,PhD,109131.5
+Consulting,Male,Bachelor's,451087
+Consulting,Male,Diploma,87025
+Consulting,Male,High School,104908.25
+Consulting,Male,Master's,422859.25
+Consulting,Male,Other,59259
+Consulting,Male,PhD,786004
+Consulting,Non-binary,Bachelor's,42064.75
+Consulting,Non-binary,Diploma,120822.6667
+Consulting,Non-binary,High School,82501.6667
+Consulting,Non-binary,Master's,71454.6
+Consulting,Non-binary,Other,92483
+Consulting,Prefer not to say,Bachelor's,78328
+Consulting,Prefer not to say,Diploma,199861.75
+Consulting,Prefer not to say,High School,1143063
+Consulting,Prefer not to say,Other,377945.6667
+Consulting,Prefer not to say,PhD,160421.4
+Education,Female,Bachelor's,56270
+Education,Female,Diploma,497163.375
+Education,Female,High School,79512.5
+Education,Female,Master's,36228.4
+Education,Female,Other,79490.1429
+Education,Female,PhD,86746
+Education,Male,Bachelor's,54887
+Education,Male,Diploma,36896.5
+Education,Male,High School,309001.6
+Education,Male,Master's,279453.8571
+Education,Male,Other,344688.2
+Education,Male,PhD,380063.8
+Education,Non-binary,Bachelor's,336351.6667
+Education,Non-binary,Diploma,92511.6667
+Education,Non-binary,High School,381852
+Education,Non-binary,Master's,242025.7143
+Education,Non-binary,Other,162645.1111
+Education,Non-binary,PhD,126569
+Education,Prefer not to say,Bachelor's,352762.5
+Education,Prefer not to say,Diploma,27725.5
+Education,Prefer not to say,High School,61055.8
+Education,Prefer not to say,Master's,434401.5
+Education,Prefer not to say,Other,81493.625
+Education,Prefer not to say,PhD,354419.5
+Finance,Female,Bachelor's,72627
+Finance,Female,Diploma,84464.6
+Finance,Female,High School,107126.5
+Finance,Female,Master's,86553.4
+Finance,Female,Other,281136.6667
+Finance,Female,PhD,371644.25
+Finance,Male,Bachelor's,272765.8
+Finance,Male,Diploma,434709.5
+Finance,Male,High School,81275.6667
+Finance,Male,Master's,409168.3333
+Finance,Male,Other,135800.2
+Finance,Male,PhD,118087.7143
+Finance,Non-binary,Bachelor's,70089.1667
+Finance,Non-binary,Diploma,85087.5
+Finance,Non-binary,Master's,354984.8
+Finance,Non-binary,Other,697466
+Finance,Non-binary,PhD,114802
+Finance,Prefer not to say,Bachelor's,67735.6667
+Finance,Prefer not to say,Diploma,61340
+Finance,Prefer not to say,High School,99189.6667
+Finance,Prefer not to say,Master's,545982
+Finance,Prefer not to say,Other,63123.6667
+Finance,Prefer not to say,PhD,1102795
+Government,Female,Bachelor's,45650
+Government,Female,Diploma,116470
+Government,Female,High School,367380
+Government,Female,Master's,92820
+Government,Female,Other,69699
+Government,Female,PhD,132660
+Government,Male,Bachelor's,324574
+Government,Male,Diploma,100003.3333
+Government,Male,High School,437505.25
+Government,Male,Master's,95997
+Government,Male,Other,57448.6667
+Government,Male,PhD,300243.4
+Government,Non-binary,Bachelor's,126858.5
+Government,Non-binary,Diploma,83639.6667
+Government,Non-binary,High School,503023.1667
+Government,Non-binary,Master's,467270.2
+Government,Non-binary,PhD,100221.5
+Government,Prefer not to say,Bachelor's,80121
+Government,Prefer not to say,Diploma,113846.5
+Government,Prefer not to say,High School,87617
+Government,Prefer not to say,Master's,97841.8333
+Government,Prefer not to say,Other,135082.25
+Government,Prefer not to say,PhD,75126.5
+Health Care,Female,Bachelor's,275397.6
+Health Care,Female,Diploma,59165.5
+Health Care,Female,High School,66034
+Health Care,Female,Master's,169992.5
+Health Care,Female,Other,232447.8333
+Health Care,Female,PhD,432251
+Health Care,Male,Bachelor's,82656
+Health Care,Male,Diploma,426864.6667
+Health Care,Male,High School,290837.9
+Health Care,Male,Master's,237119.6
+Health Care,Male,Other,154793.125
+Health Care,Male,PhD,251892.6667
+Health Care,Non-binary,Bachelor's,70078.25
+Health Care,Non-binary,Diploma,270619
+Health Care,Non-binary,High School,156255.75
+Health Care,Non-binary,Master's,122174.3846
+Health Care,Non-binary,Other,416226.75
+Health Care,Non-binary,PhD,404680
+Health Care,Prefer not to say,Bachelor's,312040.8333
+Health Care,Prefer not to say,Diploma,1200309.714
+Health Care,Prefer not to say,High School,88318
+Health Care,Prefer not to say,Master's,50124.6667
+Health Care,Prefer not to say,Other,288889.375
+Health Care,Prefer not to say,PhD,157432.125
+Information Technology,Female,Bachelor's,62585.2857
+Information Technology,Female,Diploma,290559.1538
+Information Technology,Female,High School,112054.3333
+Information Technology,Female,Master's,261689.4444
+Information Technology,Female,Other,457065.1667
+Information Technology,Female,PhD,138658.6
+Information Technology,Male,Bachelor's,270913.7778
+Information Technology,Male,Diploma,569457
+Information Technology,Male,High School,344438.75
+Information Technology,Male,Master's,388005.1429
+Information Technology,Male,Other,196461.8
+Information Technology,Male,PhD,212636.3636
+Information Technology,Non-binary,Bachelor's,171164.9
+Information Technology,Non-binary,Diploma,225921.125
+Information Technology,Non-binary,High School,199841.5
+Information Technology,Non-binary,Master's,418873.8571
+Information Technology,Non-binary,Other,192460.6
+Information Technology,Non-binary,PhD,200634.2857
+Information Technology,Prefer not to say,Bachelor's,217703.625
+Information Technology,Prefer not to say,Diploma,96258.5714
+Information Technology,Prefer not to say,High School,376273.5455
+Information Technology,Prefer not to say,Master's,212313
+Information Technology,Prefer not to say,Other,149369
+Information Technology,Prefer not to say,PhD,178469
+Manufacturing,Female,Bachelor's,63079.5
+Manufacturing,Female,Diploma,374897
+Manufacturing,Female,High School,573918.6
+Manufacturing,Female,Master's,41162
+Manufacturing,Female,Other,66859.5
+Manufacturing,Female,PhD,158659
+Manufacturing,Male,Bachelor's,60788.5
+Manufacturing,Male,Diploma,790305
+Manufacturing,Male,High School,336501.75
+Manufacturing,Male,Master's,87730
+Manufacturing,Male,Other,461005
+Manufacturing,Male,PhD,293847.25
+Manufacturing,Non-binary,Bachelor's,80298.3333
+Manufacturing,Non-binary,Diploma,810754
+Manufacturing,Non-binary,High School,47490.5
+Manufacturing,Non-binary,Master's,45146
+Manufacturing,Non-binary,Other,81060
+Manufacturing,Non-binary,PhD,109815
+Manufacturing,Prefer not to say,Bachelor's,63067.5
+Manufacturing,Prefer not to say,Diploma,89722.6667
+Manufacturing,Prefer not to say,High School,75006.6667
+Manufacturing,Prefer not to say,Master's,49494.5
+Manufacturing,Prefer not to say,PhD,73892.8
+Retail,Female,Bachelor's,80527
+Retail,Female,Diploma,339600.75
+Retail,Female,High School,91950.4
+Retail,Female,Master's,86901.5
+Retail,Female,Other,320129.6
+Retail,Female,PhD,108312
+Retail,Male,Bachelor's,238223
+Retail,Male,Diploma,119189
+Retail,Male,Master's,90551.5
+Retail,Male,PhD,27453
+Retail,Non-binary,Bachelor's,62951.2
+Retail,Non-binary,Diploma,318634
+Retail,Non-binary,Master's,498215.2
+Retail,Non-binary,Other,54926
+Retail,Prefer not to say,Bachelor's,234032.5
+Retail,Prefer not to say,Diploma,80449.3333
+Retail,Prefer not to say,High School,54592.5
+Retail,Prefer not to say,Master's,53639.4
+Retail,Prefer not to say,Other,328776
+Retail,Prefer not to say,PhD,66498
+Telecom,Female,Bachelor's,102811
+Telecom,Female,Diploma,126434
+Telecom,Female,High School,81136.6667
+Telecom,Female,Master's,105017
+Telecom,Female,Other,590002.75
+Telecom,Female,PhD,401016
+Telecom,Male,Bachelor's,546821.25
+Telecom,Male,Diploma,90760
+Telecom,Male,High School,48942
+Telecom,Male,Master's,1267718
+Telecom,Male,Other,103140.3333
+Telecom,Male,PhD,682978.25
+Telecom,Non-binary,Bachelor's,71391
+Telecom,Non-binary,High School,102177
+Telecom,Non-binary,Master's,73028
+Telecom,Non-binary,Other,72721
+Telecom,Non-binary,PhD,64378.3333
+Telecom,Prefer not to say,Bachelor's,88614
+Telecom,Prefer not to say,Diploma,318880
+Telecom,Prefer not to say,High School,44113
+Telecom,Prefer not to say,Master's,79798.6667
+Telecom,Prefer not to say,Other,444018.8333
+Telecom,Prefer not to say,PhD,99905.6667
+Unknown,Unknown,Bachelor's,0
+Unknown,Unknown,Diploma,0
+Unknown,Unknown,High School,0
+Unknown,Unknown,Master's,0
+Unknown,Unknown,Other,0
+Unknown,Unknown,PhD,0
